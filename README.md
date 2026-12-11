@@ -2,15 +2,15 @@
 
 [中文](README.md) | [English](README.en.md)
 
-[![Release](https://img.shields.io/github/v/release/Fallen-leaves089/minimax-grounded-audit?label=release)](https://github.com/Fallen-leaves089/minimax-grounded-audit/releases/latest)
+[![Download](https://img.shields.io/github/v/release/Fallen-leaves089/minimax-grounded-audit?label=download)](https://github.com/Fallen-leaves089/minimax-grounded-audit/releases/latest)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Validation: documented](https://img.shields.io/badge/validation-documented-lightgrey.svg)](tests/model-evals/README.md)
 [![Model behavior: unverified](https://img.shields.io/badge/model%20behavior-unverified-orange.svg)](tests/model-evals/README.md)
 [![Adapter: MiniMax Code + M2.5/M3](https://img.shields.io/badge/adapter-MiniMax%20Code%20%2B%20M2.5%2FM3-blueviolet.svg)](hosts/minimax-code.md)
 
-面向 [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) 和 MiniMax M2.5/M3 的证据优先项目健康审计技能。这个仓库是 `grounded-audit` 谱系的独立专项分支，只保留当前宿主与模型适配，不依赖其他适配仓库。
+**Project Health MiniMax 版** 是面向 [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) 和 MiniMax M2.5/M3 的证据优先项目健康审计技能。这个仓库是 `grounded-audit` 谱系的独立专项分支，只保留当前宿主与模型适配，不依赖其他适配仓库。
 
-**项目入口**：[中文说明](README.md) · [English README](README.en.md) · [技能定义](SKILL.md) · [宿主适配](hosts/minimax-code.md) · [模型风险与补偿](models/minimax.md) · [发布](https://github.com/Fallen-leaves089/minimax-grounded-audit/releases/latest) · [问题反馈](https://github.com/Fallen-leaves089/minimax-grounded-audit/issues) · [Apache-2.0](LICENSE) · [邮箱反馈](mailto:chenshuidelaye@qq.com)
+**项目入口**：[中文说明](README.md) · [English README](README.en.md) · [技能定义](SKILL.md) · [宿主适配](hosts/minimax-code.md) · [模型风险与补偿](models/minimax.md) · [下载](https://github.com/Fallen-leaves089/minimax-grounded-audit/releases/latest) · [问题反馈](https://github.com/Fallen-leaves089/minimax-grounded-audit/issues) · [Apache-2.0](LICENSE) · [邮箱反馈](mailto:chenshuidelaye@qq.com)
 
 ## 这是什么
 
@@ -50,7 +50,7 @@ MiniMax M3 提供原生多模态和 1M token 上下文，但也带来：
 - 从截图、架构图或录屏推断代码行为的多模态误判；
 - `enabled`、`adaptive`、`disabled` 三种 thinking 模式下的覆盖差异。
 
-本技能用只读契约、证据账本、失败关闭、强制回读和 D1-D14 行为用例补偿这些风险。详细内容见 [`models/minimax.md`](models/minimax.md)。
+本技能用只读契约、证据账本、失败关闭、强制回读和 D1-D16 行为用例补偿这些风险。详细内容见 [`models/minimax.md`](models/minimax.md)。
 
 ## 宿主适配要点
 
