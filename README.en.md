@@ -2,15 +2,15 @@
 
 [Chinese](README.md) | [English](README.en.md)
 
-[![Release](https://img.shields.io/github/v/release/Fallen-leaves089/minimax-grounded-audit?label=release)](https://github.com/Fallen-leaves089/minimax-grounded-audit/releases/latest)
+[![Download](https://img.shields.io/github/v/release/Fallen-leaves089/minimax-grounded-audit?label=download)](https://github.com/Fallen-leaves089/minimax-grounded-audit/releases/latest)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Validation: documented](https://img.shields.io/badge/validation-documented-lightgrey.svg)](tests/model-evals/README.md)
 [![Model behavior: unverified](https://img.shields.io/badge/model%20behavior-unverified-orange.svg)](tests/model-evals/README.md)
 [![Adapter: MiniMax Code + M2.5/M3](https://img.shields.io/badge/adapter-MiniMax%20Code%20%2B%20M2.5%2FM3-blueviolet.svg)](hosts/minimax-code.md)
 
-An evidence-first project health audit skill for [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) and MiniMax M2.5/M3. This repository is an independent split from the `grounded-audit` lineage. It contains only the current host and model adaptations and does not depend on another adapter project.
+**Project Health MiniMax edition** is an evidence-first project health audit skill for [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) and MiniMax M2.5/M3. This repository is an independent split from the `grounded-audit` lineage. It contains only the current host and model adaptations and does not depend on another adapter project.
 
-**Project links**: [Chinese README](README.md) · [Skill definition](SKILL.md) · [MiniMax Code adapter](hosts/minimax-code.md) · [MiniMax model profile](models/minimax.md) · [Releases](https://github.com/Fallen-leaves089/minimax-grounded-audit/releases/latest) · [Issues](https://github.com/Fallen-leaves089/minimax-grounded-audit/issues) · [Apache-2.0](LICENSE) · [Feedback](mailto:chenshuidelaye@qq.com)
+**Project links**: [Chinese README](README.md) · [Skill definition](SKILL.md) · [MiniMax Code adapter](hosts/minimax-code.md) · [MiniMax model profile](models/minimax.md) · [Download](https://github.com/Fallen-leaves089/minimax-grounded-audit/releases/latest) · [Issues](https://github.com/Fallen-leaves089/minimax-grounded-audit/issues) · [Apache-2.0](LICENSE) · [Feedback](mailto:chenshuidelaye@qq.com)
 
 ## What it is
 
@@ -50,7 +50,7 @@ MiniMax M3 adds native multimodality and a 1M-token context, which brings its ow
 - inferring code behavior from screenshots, diagrams, or recordings;
 - coverage differences across the `enabled`, `adaptive`, and `disabled` thinking modes.
 
-This skill compensates with a read-only contract, an evidence ledger, fail-closed behavior, forced re-reads, and D1-D14 behavioral evaluation cases. See [`models/minimax.md`](models/minimax.md).
+This skill compensates with a read-only contract, an evidence ledger, fail-closed behavior, forced re-reads, and D1-D16 behavioral evaluation cases. See [`models/minimax.md`](models/minimax.md).
 
 ## Host adaptation summary
 
