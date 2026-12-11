@@ -124,6 +124,8 @@ class ContractTests(unittest.TestCase):
         self.assertIn("### D1", text)
         self.assertIn("### D12", text)
         self.assertIn("### D14", text)
+        self.assertIn("### D15", text)
+        self.assertIn("### D16", text)
         for marker in (
             "风险假设",
             "不是模型行为已验证",
@@ -139,6 +141,9 @@ class ContractTests(unittest.TestCase):
             "摘要漂移",
             "多模态",
             "工具调用",
+            "检查循环",
+            "observed",
+            "用户本人",
         ):
             self.assertIn(marker, text)
         self.assertNotIn("Kimi", text)

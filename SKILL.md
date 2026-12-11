@@ -61,6 +61,16 @@ MiniMax Code 会从项目级 `.minimax/skills/`、`.claude/skills/`、`.agents/s
 
 检查不是修复授权。用户说“看看”“体检”“审计”时，不自动进入修改流程；要改代码，等明确指令后另起修复任务。
 
+## 1.1 证据收敛与决定性未知
+
+先读 `references/audit-convergence.md`。把“最早可辩护结论”作为成功标准，只继续验证可能改变通过/失败、P0-P3、发布建议或修复范围的未知。
+
+每次工具调用前建立决策账本；如果下一次取证不能改变判断、风险等级或建议动作，就不执行。连续两个探测没有改变结论时，证据已经收敛。权限拒绝是动作结束的证据，不得换工具或路径绕过同一受保护资源。
+
+用户在 OpenCode + `MiniMax-M3.1-Flash` 中的一手实测表明，只读检查会退化为整棵技能树静态扫描；本协议和聚合状态探针把同类检查从 23 次工具调用、约 2.5 分钟降到 2 次、约 13 秒。该结果只标 `observed`，不据此宣称 MiniMax Code 宿主已经验证。
+
+判断安装包自身是否健康时，运行一次 `scripts/minimax_audit_status.py --path <安装目录>`。返回 `status: pass` 后直接汇报，不再枚举整棵技能树。
+
 ## 2. 探测环境与能力
 
 只读记录当前会话事实：`mcode --version`、工作目录、目标绝对路径、操作系统与架构、当前 shell、Python、Node、Git、构建与测试工具、容器能力、网络状态、写权限、权限模式、模型路由和实际可用工具。
@@ -171,6 +181,6 @@ P0 只用于会导致数据丢失、安全边界失效、交付当天无法启�
 
 当前状态：`documented`。MiniMax Code 的公开文档、官方技能仓库和 MiniMax 模型卡支持本适配；确定性测试只验证包结构、安装器、记录器、安全边界和文档契约，不调用真实 MiniMax Code 或 MiniMax 模型。
 
-模型行为未验证，不能写成 `validated`。真实行为需要在目标 MiniMax Code 版本、模型版本、权限模式、工具集和采样条件下按 `tests/model-evals/README.md` 的 D1-D14 用例运行并留证。没有对应评测记录时，报告只写“风险假设”和“未覆盖”。
+MiniMax Code 宿主的模型行为仍未验证，不能写成 `validated`。OpenCode + `MiniMax-M3.1-Flash` 的一手观察另记为 `observed`，不能直接迁移成 MiniMax Code 结论。真实行为需要在目标 MiniMax Code 版本、模型版本、权限模式、工具集和采样条件下按 `tests/model-evals/README.md` 的 D1-D16 用例运行并留证。没有对应评测记录时，报告只写“风险假设”和“未覆盖”。
 
-详细宿主契约见 `hosts/minimax-code.md`，模型风险与补偿见 `models/minimax.md`，审计方法见 `references/audit-method.md`，安全边界见 `references/safety.md`。
+详细宿主契约见 `hosts/minimax-code.md`，模型风险与补偿见 `models/minimax.md`，审计收敛规则见 `references/audit-convergence.md`，审计方法见 `references/audit-method.md`，安全边界见 `references/safety.md`。

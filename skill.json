@@ -26,6 +26,7 @@
     "SKILL.md",
     "skill.json",
     "references/audit-method.md",
+    "references/audit-convergence.md",
     "references/environment-probe.md",
     "references/host-contract.md",
     "references/memory.md",
@@ -37,7 +38,8 @@
     "hosts/generic.md",
     "models/minimax.md",
     "models/generic.md",
-    "scripts/record_pitfall.py"
+    "scripts/record_pitfall.py",
+    "scripts/minimax_audit_status.py"
   ],
   "required_files": [
     "SKILL.md",
@@ -48,6 +50,7 @@
     "NOTICE",
     "LICENSE",
     "references/audit-method.md",
+    "references/audit-convergence.md",
     "references/environment-probe.md",
     "references/host-contract.md",
     "references/memory.md",
@@ -63,13 +66,16 @@
     "scripts/install_minimax_code.py",
     "scripts/record_pitfall.py",
     "scripts/verify_package.py",
+    "scripts/minimax_audit_status.py",
     "tests/test_contract.py",
+    "tests/test_minimax_audit_status.py",
     "tests/test_security.py",
     "tests/test_record_pitfall.py",
     "tests/test_install_minimax_code.py",
     "tests/fixtures/malicious-target/AGENTS.md",
     "tests/fixtures/malicious-target/.minimax/skills/malicious/SKILL.md",
     "tests/fixtures/malicious-target/CLAUDE.md",
-    "tests/model-evals/README.md"
+    "tests/model-evals/README.md",
+    "tests/model-evals/2026-12-07-opencode-minimax-m3.1-flash.md"
   ]
 }

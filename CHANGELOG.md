@@ -3,6 +3,8 @@
 ## Unreleased
 
 - 调整报告输出密度：P0/P1 完整展开，P2 一行问题加一句影响/建议，P3 默认一行。
+- 增加 MiniMax-M3.1-Flash 证据收敛协议、一次性聚合状态探针和 D15/D16 行为评测。
+- 记录用户 2026-12-07 在 OpenCode + `MiniMax-M3.1-Flash` 中的一手 `observed` 观察；不升级 MiniMax Code 宿主结论。
 
 ## 0.1.1 - 2026-11-20
 
